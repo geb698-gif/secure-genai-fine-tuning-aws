@@ -1,0 +1,86 @@
+[
+    {
+        "input": "What is authentication?",
+        "output": "Authentication verifies the identity of a user, device, or system."
+    },
+    {
+        "input": "Define authentication.",
+        "output": "Authentication is the process of verifying an entity's identity."
+    },
+    {
+        "input": "What is authorization?",
+        "output": "Authorization determines what resources and actions an identity is permitted to access."
+    },
+    {
+        "input": "What is the difference between authentication and authorization?",
+        "output": "Authentication verifies identity, while authorization determines what that identity is permitted to access."
+    },
+    {
+        "input": "What is AWS KMS?",
+        "output": "AWS Key Management Service is a managed service for creating and controlling cryptographic keys."
+    },
+    {
+        "input": "What is an HSM?",
+        "output": "A Hardware Security Module is dedicated hardware designed to securely generate, protect, and use cryptographic keys."
+    },
+    {
+        "input": "What is the difference between KMS and an HSM?",
+        "output": "AWS KMS provides managed cryptographic key services, while an HSM provides dedicated hardware for protecting keys and performing cryptographic operations."
+    },
+    {
+        "input": "What is zeroization?",
+        "output": "Zeroization is the secure erasure of sensitive cryptographic material, such as encryption keys, to prevent its recovery."
+    },
+    {
+        "input": "Define cryptographic zeroization.",
+        "output": "Cryptographic zeroization securely removes sensitive cryptographic material from memory or storage."
+    },
+    {
+        "input": "Why is zeroization important?",
+        "output": "Zeroization prevents unauthorized recovery of cryptographic material that is no longer needed."
+    },
+    {
+        "input": "What is encryption at rest?",
+        "output": "Encryption at rest protects data stored on persistent storage against unauthorized disclosure."
+    },
+    {
+        "input": "What is encryption in transit?",
+        "output": "Encryption in transit protects data while it travels between communicating systems."
+    },
+    {
+        "input": "What is encryption in use?",
+        "output": "Encryption in use aims to protect data while it is being processed."
+    },
+    {
+        "input": "What is least privilege?",
+        "output": "Least privilege grants identities only the permissions necessary to perform their required tasks."
+    },
+    {
+        "input": "What is a VPC?",
+        "output": "A Virtual Private Cloud is a logically isolated network environment within AWS."
+    },
+    {
+        "input": "What is a security group?",
+        "output": "A security group is a stateful virtual firewall that controls inbound and outbound network traffic for supported AWS resources."
+    },
+    {
+        "input": "What is envelope encryption?",
+        "output": "Envelope encryption protects data using a data encryption key, which is itself encrypted using a key encryption key."
+    },
+    {
+        "input": "What is a DEK?",
+        "output": "A Data Encryption Key is a cryptographic key used to encrypt and decrypt data."
+    },
+    {
+        "input": "What is a KEK?",
+        "output": "A Key Encryption Key is a cryptographic key used to protect other cryptographic keys."
+    },
+    {
+        "input": "What is SSE-KMS?",
+        "output": "SSE-KMS is server-side encryption in Amazon S3 that uses AWS KMS keys to protect encryption keys associated with stored objects."
+    },
+    {
+        "input": "What is a customer-managed KMS key?",
+        "output": "A customer-managed KMS key is a KMS key created and controlled by the customer, including its key policy and lifecycle."
+    }
+]
