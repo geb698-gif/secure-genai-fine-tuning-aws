@@ -221,3 +221,42 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# AWS credentials and secrets
+.aws/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials
+*.pem
+*.key
+
+# Large model artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+
+# Training artifacts
+checkpoint-*/
+qwen2.5-base-model/
+qwen2.5-cloud-security/
+qwen2.5-cloud-security-lora/
+archive/
+outputs/
+
+# Jupyter and application temporary files
+.ipynb_checkpoints/
+*.log
+
+# macOS system files
+.DS_Store
+
+# Raw security audit logs
+cloudtrail-*.json
+
